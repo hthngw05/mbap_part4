@@ -1,6 +1,5 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
-
 import 'package:forui/forui.dart';
 
 // ignore_for_file: avoid_redundant_argument_values
@@ -51,6 +50,7 @@ import 'package:forui/forui.dart';
 /// ```
 ///
 /// See https://forui.dev/docs/themes#customize-themes for more information.
+
 FFormFieldStyle formFieldStyle({
   required FColors colors,
   required FTypography typography,

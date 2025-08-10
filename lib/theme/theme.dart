@@ -1,3 +1,4 @@
+import 'package:flutter/services.dart';
 import 'package:forui/forui.dart';
 import 'package:flutter/material.dart';
 
@@ -16,6 +17,10 @@ import 'package:flutter/material.dart';
 /// See https://forui.dev/docs/themes#customize-themes for more information.
 FThemeData get lightTheme {
   const colors = FColors(
+    systemOverlayStyle: SystemUiOverlayStyle(
+      statusBarColor: Colors.transparent,
+      systemNavigationBarColor: Colors.transparent,
+    ),
     brightness: Brightness.light,
     barrier: Color(0x33000000),
     background: Color(0xFFFFFFFF),
@@ -40,23 +45,26 @@ FThemeData get lightTheme {
 }
 
 FThemeData get darkTheme {
-  // Dark theme colors
   const colors = FColors(
+    systemOverlayStyle: SystemUiOverlayStyle(
+      statusBarColor: Colors.transparent,
+      systemNavigationBarColor: Colors.transparent,
+    ),
     brightness: Brightness.dark,
     barrier: Color(0x7A000000),
-    background: Color(0xFF09090B),
-    foreground: Color(0xFFFAFAFA),
-    primary: Color(0xFFFAFAFA),
-    primaryForeground: Color(0xFF18181B),
-    secondary: Color(0xFF27272A),
-    secondaryForeground: Color(0xFFFAFAFA),
-    muted: Color(0xFF27272A),
-    mutedForeground: Color(0xFFA1A1AA),
-    destructive: Color(0xFF7F1D1D),
-    destructiveForeground: Color(0xFFFAFAFA),
-    error: Color(0xFF7F1D1D),
-    errorForeground: Color(0xFFFAFAFA),
-    border: Color(0xFF27272A),
+    background: Color(0xFF1C1C1E), // Better contrast
+    foreground: Color(0xFFFFFFFF), // Pure white text
+    primary: Color(0xFF6BC663),
+    primaryForeground: Color(0xFF000000),
+    secondary: Color(0xFF2C2C2E),
+    secondaryForeground: Color(0xFFE5E5E7),
+    muted: Color(0xFF2C2C2E),
+    mutedForeground: Color(0xFFAEAEB2), // MUCH BETTER!
+    destructive: Color(0xFFFF453A),
+    destructiveForeground: Color(0xFFFFFFFF),
+    error: Color(0xFFFF453A),
+    errorForeground: Color(0xFFFFFFFF),
+    border: Color(0xFF3A3A3C),
   );
 
   final typography = _typography(colors: colors);
@@ -123,24 +131,6 @@ FTypography _typography({
     fontSize: 35,
     height: 1,
   ),
-  // xl6: TextStyle(
-  //   color: colors.foreground,
-  //   fontFamily: defaultFontFamily,
-  //   fontSize: 60,
-  //   height: 1,
-  // ),
-  // xl7: TextStyle(
-  //   color: colors.foreground,
-  //   fontFamily: defaultFontFamily,
-  //   fontSize: 72,
-  //   height: 1,
-  // ),
-  // xl8: TextStyle(
-  //   color: colors.foreground,
-  //   fontFamily: defaultFontFamily,
-  //   fontSize: 96,
-  //   height: 1,
-  // ),
 );
 
 FStyle _style({required FColors colors, required FTypography typography}) =>

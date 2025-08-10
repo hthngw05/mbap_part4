@@ -2,4 +2,8 @@
 <resources>
     <color name="ic_launcher_background">#EDF1E0</color>
     <color name="launcher_background_color">#EDF1E0</color>
+    <color name="com_facebook_button_background_color_focused_disabled">#C7C7C7</color>
+<color name="com_facebook_button_background_color_focused">#3b5998</color>
+<color name="com_facebook_button_border_color_focused">#8b9dc3</color>
+
 </resources>

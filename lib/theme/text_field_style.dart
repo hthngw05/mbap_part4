@@ -82,13 +82,15 @@ FTextFieldStyle textFieldStyle({
       WidgetState.disabled: textStyle.copyWith(
         color: colors.disable(colors.primary),
       ),
-      WidgetState.any: textStyle.copyWith(color: colors.primary),
+      WidgetState.any: textStyle.copyWith(color: colors.foreground),
     }),
     hintTextStyle: FWidgetStateMap({
       WidgetState.disabled: textStyle.copyWith(
         color: colors.disable(colors.border),
       ),
-      WidgetState.any: textStyle.copyWith(color: colors.mutedForeground),
+      WidgetState.any: textStyle.copyWith(
+        color: colors.mutedForeground.withAlpha(80),
+      ),
     }),
     counterTextStyle: FWidgetStateMap({
       WidgetState.disabled: textStyle.copyWith(

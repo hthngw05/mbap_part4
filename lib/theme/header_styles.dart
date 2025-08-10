@@ -1,5 +1,6 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 
 import 'package:forui/forui.dart';
 
@@ -57,6 +58,10 @@ FHeaderStyles headerStyles({
   required FStyle style,
 }) => FHeaderStyles(
   rootStyle: FHeaderStyle(
+    systemOverlayStyle: SystemUiOverlayStyle(
+      statusBarColor: Colors.transparent,
+      systemNavigationBarColor: Colors.transparent,
+    ),
     titleTextStyle: typography.xl3.copyWith(
       color: colors.foreground,
       fontWeight: FontWeight.w700,
@@ -66,6 +71,10 @@ FHeaderStyles headerStyles({
     padding: style.pagePadding.copyWith(bottom: 15),
   ),
   nestedStyle: FHeaderStyle(
+    systemOverlayStyle: SystemUiOverlayStyle(
+      statusBarColor: Colors.transparent,
+      systemNavigationBarColor: Colors.transparent,
+    ),
     titleTextStyle: typography.xl.copyWith(
       color: colors.foreground,
       fontWeight: FontWeight.w600,

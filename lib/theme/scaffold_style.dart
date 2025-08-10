@@ -1,5 +1,6 @@
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
 
 import 'package:forui/forui.dart';
 
@@ -55,7 +56,12 @@ FScaffoldStyle scaffoldStyle({
   required FColors colors,
   required FStyle style,
 }) => FScaffoldStyle(
+  systemOverlayStyle: SystemUiOverlayStyle(
+    statusBarColor: Colors.transparent,
+    systemNavigationBarColor: Colors.transparent,
+  ),
   backgroundColor: colors.background,
+  sidebarBackgroundColor: colors.muted,
   childPadding: style.pagePadding.copyWith(top: 0, bottom: 0),
   footerDecoration: BoxDecoration(
     border: Border(
